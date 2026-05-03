@@ -294,7 +294,7 @@ const VIP_AC = [13, 86, 141, 193];
 
 const TRANSLATIONS = {
   en: {
-    title: "Tamil Nadu Election Results 2026", subtitle: "Live Counting â€” May 4, 2026",
+    title: "Tamil Nadu Election Results 2026", subtitle: "Live Counting - May 4, 2026",
     seats: "Seats", majority: "Majority", won: "Won", leading: "Leading", trailing: "Trailing",
     awaited: "Awaited", candidate: "Candidate", party: "Party", votes: "Votes", margin: "Margin",
     status: "Status", constituency: "Constituency", district: "District", search: "Search constituency...",
@@ -307,17 +307,17 @@ const TRANSLATIONS = {
     stats: "Election Statistics", totalValidVotes: "Total Valid Votes", leadMargin: "Lead Margin",
   },
   ta: {
-    title: "à®¤à®®à®¿à®´à¯à®¨à®¾à®Ÿà¯ à®¤à¯‡à®°à¯à®¤à®²à¯ à®®à¯à®Ÿà®¿à®µà¯à®•à®³à¯ 2026", subtitle: "à®¨à¯‡à®°à®Ÿà®¿ à®Žà®£à¯à®£à®¿à®•à¯à®•à¯ˆ â€” à®®à¯‡ 4, 2026",
-    seats: "à®‡à®Ÿà®™à¯à®•à®³à¯", majority: "à®ªà¯†à®°à¯à®®à¯à®ªà®¾à®©à¯à®®à¯ˆ", won: "à®µà¯†à®±à¯à®±à®¿", leading: "à®®à¯à®©à¯à®©à®£à®¿", trailing: "à®ªà®¿à®©à¯à®¤à®™à¯à®•à®¿",
-    awaited: "à®•à®¾à®¤à¯à®¤à®¿à®°à¯à®ªà¯à®ªà¯", candidate: "à®µà¯‡à®Ÿà¯à®ªà®¾à®³à®°à¯", party: "à®•à®Ÿà¯à®šà®¿", votes: "à®µà®¾à®•à¯à®•à¯à®•à®³à¯", margin: "à®‡à®Ÿà¯ˆà®µà¯†à®³à®¿",
-    status: "à®¨à®¿à®²à¯ˆ", constituency: "à®¤à¯Šà®•à¯à®¤à®¿", district: "à®®à®¾à®µà®Ÿà¯à®Ÿà®®à¯", search: "à®¤à¯Šà®•à¯à®¤à®¿ à®¤à¯‡à®Ÿà¯à®•...",
-    filterDistrict: "à®…à®©à¯ˆà®¤à¯à®¤à¯ à®®à®¾à®µà®Ÿà¯à®Ÿà®™à¯à®•à®³à¯", filterStatus: "à®…à®©à¯ˆà®¤à¯à®¤à¯ à®¨à®¿à®²à¯ˆ", filterParty: "à®…à®©à¯ˆà®¤à¯à®¤à¯ à®•à®Ÿà¯à®šà®¿à®•à®³à¯",
-    lastUpdated: "à®•à®Ÿà¯ˆà®šà®¿à®¯à®¾à®• à®ªà¯à®¤à¯à®ªà¯à®ªà®¿à®•à¯à®•à®ªà¯à®ªà®Ÿà¯à®Ÿà®¤à¯", liveRefresh: "à®¨à¯‡à®°à®Ÿà®¿", refreshNow: "à®‡à®ªà¯à®ªà¯‹à®¤à¯ à®ªà¯à®¤à¯à®ªà¯à®ªà®¿", nextRefresh: "à®…à®Ÿà¯à®¤à¯à®¤ à®ªà¯à®¤à¯à®ªà¯à®ªà®¿à®ªà¯à®ªà¯",
-    tableView: "à®…à®Ÿà¯à®Ÿà®µà®£à¯ˆ", cardView: "à®…à®Ÿà¯à®Ÿà¯ˆà®•à®³à¯", expandAll: "à®…à®©à¯ˆà®¤à¯à®¤à¯ˆà®¯à¯à®®à¯ à®µà®¿à®°à®¿à®µà®¾à®•à¯à®•à¯", collapseAll: "à®…à®©à¯ˆà®¤à¯à®¤à¯ˆà®¯à¯à®®à¯ à®šà¯à®°à¯à®•à¯à®•à¯",
-    totalSeats: "à®®à¯Šà®¤à¯à®¤ à®‡à®Ÿà®™à¯à®•à®³à¯: 234", majorityMark: "à®ªà¯†à®°à¯à®®à¯à®ªà®¾à®©à¯à®®à¯ˆ: 118", countingInProgress: "à®Žà®£à¯à®£à®¿à®•à¯à®•à¯ˆ à®¨à®Ÿà¯ˆà®ªà¯†à®±à¯à®•à®¿à®±à®¤à¯",
-    resultsAwaited: "à®•à®¾à®²à¯ˆ 8 à®®à®£à®¿à®•à¯à®•à¯ à®®à¯à®Ÿà®¿à®µà¯à®•à®³à¯", evmVotes: "à®‡.à®µà®¾.à®‡ à®µà®¾à®•à¯à®•à¯à®•à®³à¯", postalVotes: "à®…à®žà¯à®šà®²à¯ à®µà®¾à®•à¯à®•à¯à®•à®³à¯",
-    totalVotes: "à®®à¯Šà®¤à¯à®¤ à®µà®¾à®•à¯à®•à¯à®•à®³à¯", voteShare: "à®µà®¾à®•à¯à®•à¯ %", round: "à®šà¯à®±à¯à®±à¯", reserved: "à®‡à®Ÿ à®’à®¤à¯à®•à¯à®•à¯€à®Ÿà¯", general: "à®ªà¯Šà®¤à¯",
-    stats: "à®¤à¯‡à®°à¯à®¤à®²à¯ à®ªà¯à®³à¯à®³à®¿à®µà®¿à®µà®°à®™à¯à®•à®³à¯", totalValidVotes: "à®®à¯Šà®¤à¯à®¤ à®šà¯†à®²à¯à®²à¯à®ªà®Ÿà®¿à®¯à®¾à®•à¯à®®à¯ à®µà®¾à®•à¯à®•à¯à®•à®³à¯", leadMargin: "à®®à¯à®©à¯à®©à®£à®¿ à®‡à®Ÿà¯ˆà®µà¯†à®³à®¿",
+    title: "தமிழ்நாடு தேர்தல் முடிவுகள் 2026", subtitle: "நேரடி எண்ணிக்கை - மே 4, 2026",
+    seats: "இடங்கள்", majority: "பெரும்பான்மை", won: "வெற்றி", leading: "முன்னிலை", trailing: "பின்தங்கல்",
+    awaited: "காத்திருப்பு", candidate: "வேட்பாளர்", party: "கட்சி", votes: "வாக்குகள்", margin: "வித்தியாசம்",
+    status: "நிலை", constituency: "தொகுதி", district: "மாவட்டம்", search: "தொகுதி அல்லது வேட்பாளர் தேடவும்...",
+    filterDistrict: "அனைத்து மாவட்டங்கள்", filterStatus: "அனைத்து நிலைகள்", filterParty: "அனைத்து கட்சிகள்",
+    lastUpdated: "கடைசியாக புதுப்பிக்கப்பட்டது", liveRefresh: "நேரடி", refreshNow: "புதுப்பிக்க", nextRefresh: "அடுத்த புதுப்பிப்பு",
+    tableView: "அட்டவணை", cardView: "அட்டைகள்", expandAll: "அனைத்தையும் விரி", collapseAll: "அனைத்தையும் சுருக்கு",
+    totalSeats: "மொத்த இடங்கள்: 234", majorityMark: "பெரும்பான்மை: 118", countingInProgress: "எண்ணிக்கை நடைபெறுகிறது",
+    resultsAwaited: "காலை 8:00 IST முதல் முடிவுகள்", evmVotes: "EVM வாக்குகள்", postalVotes: "அஞ்சல் வாக்குகள்",
+    totalVotes: "மொத்த வாக்குகள்", voteShare: "வாக்கு %", round: "சுற்று", reserved: "ஒதுக்கீடு", general: "பொது",
+    stats: "தேர்தல் புள்ளிவிவரங்கள்", totalValidVotes: "மொத்த செல்லுபடியாகும் வாக்குகள்", leadMargin: "முன்னிலை வித்தியாசம்",
   }
 };
 
@@ -327,6 +327,34 @@ function formatIndian(num) {
   const lastThree = n.substring(n.length - 3);
   const otherNumbers = n.substring(0, n.length - 3);
   return otherNumbers !== '' ? otherNumbers.replace(/\B(?=(\d{2})+(?!\d))/g, ',') + ',' + lastThree : lastThree;
+}
+
+const CP1252_REVERSE = {
+  0x20AC: 0x80, 0x201A: 0x82, 0x0192: 0x83, 0x201E: 0x84, 0x2026: 0x85,
+  0x2020: 0x86, 0x2021: 0x87, 0x02C6: 0x88, 0x2030: 0x89, 0x0160: 0x8A,
+  0x2039: 0x8B, 0x0152: 0x8C, 0x017D: 0x8E, 0x2018: 0x91, 0x2019: 0x92,
+  0x201C: 0x93, 0x201D: 0x94, 0x2022: 0x95, 0x2013: 0x96, 0x2014: 0x97,
+  0x02DC: 0x98, 0x2122: 0x99, 0x0161: 0x9A, 0x203A: 0x9B, 0x0153: 0x9C,
+  0x017E: 0x9E, 0x0178: 0x9F,
+};
+
+function repairMojibake(value) {
+  if (!value || !/[àÂÃ]/.test(value)) return value;
+  try {
+    const bytes = Uint8Array.from([...value].map((char) => {
+      const code = char.charCodeAt(0);
+      return CP1252_REVERSE[code] ?? (code & 0xff);
+    }));
+    const decoded = new TextDecoder('utf-8').decode(bytes);
+    return /[\u0B80-\u0BFF]/.test(decoded) ? decoded : value;
+  } catch {
+    return value;
+  }
+}
+
+function constituencyName(item, lang) {
+  if (lang !== 'ta') return item.name;
+  return repairMojibake(item.nameTa) || item.name;
 }
 
 const CORS_PROXIES = [
@@ -617,7 +645,7 @@ export default function App() {
     return data.filter(c => {
       const q = searchQuery.toLowerCase();
       const matchSearch = c.name.toLowerCase().includes(q) ||
-        c.nameTa.includes(searchQuery) ||
+        repairMojibake(c.nameTa).includes(searchQuery) ||
         (c.leader && c.leader.name.toLowerCase().includes(q));
       const matchDist = districtFilter ? c.district === districtFilter : true;
       const matchStatus = statusFilter ? c.status === statusFilter : true;
@@ -707,7 +735,7 @@ export default function App() {
                   <span className="text-[10px] text-slate-400 font-medium tabular-nums">#{item.ac}</span>
                   {item.reserved && <span className="text-[9px] bg-slate-100 text-slate-500 font-bold px-1 rounded">{item.reserved}</span>}
                 </div>
-                <h3 className="text-sm font-bold text-slate-800 leading-tight truncate mt-0.5">{lang === 'en' ? item.name : item.nameTa}</h3>
+                <h3 className="text-sm font-bold text-slate-800 leading-tight truncate mt-0.5">{constituencyName(item, lang)}</h3>
                 <p className="text-[10px] text-slate-400 mt-0.5">{item.district}</p>
               </div>
               <span className={`party-badge flex-shrink-0 ${statusClass(item.status)}`}>{t[item.status?.toLowerCase()] || t.awaited}</span>
@@ -781,7 +809,7 @@ export default function App() {
                   <td className="px-4 py-3">
                     <div className="flex items-center gap-1.5">
                       {VIP_AC.includes(item.ac) && <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />}
-                      <span className="font-semibold text-slate-800 text-sm leading-tight">{lang === 'en' ? item.name : item.nameTa}</span>
+                      <span className="font-semibold text-slate-800 text-sm leading-tight">{constituencyName(item, lang)}</span>
                       {item.reserved && <span className="text-[9px] font-bold text-slate-400 bg-slate-100 px-1 rounded">{item.reserved}</span>}
                     </div>
                   </td>
@@ -823,7 +851,7 @@ export default function App() {
               {selectedAC.reserved && <span className="text-[10px] font-bold bg-slate-100 text-slate-500 px-1.5 rounded">{selectedAC.reserved}</span>}
               {VIP_AC.includes(selectedAC.ac) && <span className="text-[10px] bg-amber-100 text-amber-700 font-bold px-1.5 rounded border border-amber-200">VIP SEAT</span>}
             </div>
-            <h2 className="text-lg font-black text-slate-900 mt-0.5">{lang === 'en' ? selectedAC.name : selectedAC.nameTa}</h2>
+            <h2 className="text-lg font-black text-slate-900 mt-0.5">{constituencyName(selectedAC, lang)}</h2>
             <p className="text-sm text-slate-500">{selectedAC.district} District</p>
           </div>
           <button onClick={() => setSelectedAC(null)} className="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 hover:bg-slate-200 text-slate-500 transition-colors">
@@ -904,7 +932,7 @@ export default function App() {
             </div>
             <span className="hidden sm:block text-xs text-slate-400 tabular-nums">{lastUpdated ? `Updated ${secondsAgo}s ago` : 'Waiting...'}</span>
             <button onClick={() => setLang(lang === 'en' ? 'ta' : 'en')} className="flex items-center gap-1 bg-slate-100 hover:bg-slate-200 border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs font-semibold text-slate-700 transition-colors">
-              {lang === 'en' ? 'à®¤à®®à®¿à®´à¯' : 'EN'}
+              {lang === 'en' ? 'தமிழ்' : 'EN'}
             </button>
           </div>
         </div>
@@ -918,7 +946,7 @@ export default function App() {
           <div className="ticker-content text-xs text-blue-100 font-medium">
             {(tickerItems.length ? tickerItems : data.slice(0, 20)).map((item, i) => (
               <span key={`${item.ac}-${i}`} className="mr-8">
-                <span className="font-bold text-white">{lang === 'en' ? item.name : item.nameTa}</span>
+                <span className="font-bold text-white">{constituencyName(item, lang)}</span>
                 <span className="mx-1.5 opacity-50" />
                 <span style={{ color: getPartyColor(item.leader?.party) || '#93C5FD' }}>{item.leader?.party || t.awaited}</span>
                 <span className="mx-1 opacity-60">-</span>
