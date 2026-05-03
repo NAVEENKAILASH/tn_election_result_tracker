@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+Tamil:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* BASE RESETS */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Inter', 'Noto Sans Tamil', system-ui, sans-serif;
+  background-color: #F8FAFC;
+  color: #0F172A;
+  min-height: 100vh;
+}
+
+/* SHIMMER SKELETON */
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    #F1F5F9 25%,
+    #E2E8F0 50%,
+    #F1F5F9 75%
+  );
+  background-size: 600px 100%;
+  animation: shimmer 1.8s infinite linear;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar       { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #F1F5F9; }
+::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+
+/* TICKER */
+.ticker-wrap { overflow: hidden; white-space: nowrap; }
+.ticker-content { display: inline-block; animation: ticker 60s linear infinite; }
+.ticker-content:hover { animation-play-state: paused; }
+
+/* SEAT BAR */
+.seat-segment { transition: all 0.4s cubic-bezier(0.4,0,0.2,1); }
+.seat-segment:hover { filter: brightness(1.08); transform: scaleY(1.06); }
+
+/* PARTY BADGE */
+.party-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* STATUS BADGES */
+.badge-won      { background:#DCFCE7; color:#15803D; border:1px solid #BBF7D0; }
+.badge-leading  { background:#EFF6FF; color:#1D4ED8; border:1px solid #BFDBFE; }
+.badge-trailing { background:#FEF2F2; color:#DC2626; border:1px solid #FECACA; }
+.badge-awaited  { background:#F8FAFC; color:#64748B; border:1px solid #E2E8F0; }
+
+/* TABLE ROWS */
+.result-row { transition: background 0.15s ease; }
+.result-row:hover { background: #F0F9FF !important; }
+
+/* MODAL OVERLAY */
+.modal-overlay {
+  position: fixed; inset: 0; z-index: 50;
+  background: rgba(15,23,42,0.5);
+  backdrop-filter: blur(4px);
+  display: flex; align-items: center; justify-content: center;
+  animation: fadeIn 0.2s ease-out;
+  padding: 16px;
+}
+.modal-box {
+  background: #FFFFFF;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px -10px rgba(0,0,0,0.25);
+  max-width: 720px; width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: slideUp 0.25s ease-out;
+}
+
+/* VOTE BAR */
+.vote-bar-bg   { background: #F1F5F9; border-radius: 4px; height: 8px; overflow: hidden; }
+.vote-bar-fill { height: 100%; border-radius: 4px; transition: width 0.6s cubic-bezier(0.4,0,0.2,1); }
+
+/* CARD */
+.result-card {
+  background: #FFFFFF;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.07);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+  overflow: hidden;
+}
+.result-card:hover {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.10);
+  transform: translateY(-2px);
+}
+
+/* VIP STAR */
+.vip-star { color: #F59E0B; font-size: 13px; }
+
+/* ALLIANCE CARD */
+.alliance-card {
+  background: #FFFFFF;
+  border-radius: 14px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+.alliance-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+}
+
+/* RESPONSIVE TABLE */
+@media (max-width: 768px) {
+  .hide-mobile { display: none !important; }
+}
+@media (max-width: 480px) {
+  .hide-sm { display: none !important; }
+}
